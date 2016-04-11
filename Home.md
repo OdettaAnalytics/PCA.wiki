@@ -4,7 +4,10 @@ Grab the code from github:
 `git clone https://github.com/OdettaAnalytics/PCA`
 
 Install extra libraries needed:
-...
+* [Numpy](http://www.numpy.org)
+* [Scipy](http://www.scipy.org)
+* [Matplotlib](http://matplotlib.org)
+* [h5py](http://www.h5py.org)
 
 # Adding Data
 
