@@ -13,8 +13,14 @@ Install extra libraries needed:
 
 To add data, run the following init script...
 
+`python odetta.py --init [type_1,type_2,...,type_n]`, where `type_i` is a supernova category.
+* E.g. `python odetta.py --init [type_Ia,type_Ib,type_IIn]`
 
-And add your data to these directories...
+This will create a global directory `supernova_data` that will contain a list of supernova category `type_i`.
+
+And add your data to these directories:
+
+`supernova_data/[type_i]/data/raw/`, where `type_i` is a supernova category that you've entered in the init script.
 
 
 # Running the Code
